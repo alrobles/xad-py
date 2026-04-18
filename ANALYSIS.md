@@ -401,8 +401,8 @@ All functions support three input types: `AReal`, `FReal`, and `float`. Function
 
 | Function | Description |
 |----------|-------------|
-| `ceil(x)` | Ceiling (round away from zero) |
-| `floor(x)` | Floor (round towards zero) |
+| `ceil(x)` | Ceiling (round towards positive infinity) |
+| `floor(x)` | Floor (round towards negative infinity) |
 | `trunc(x)` | Truncate decimals |
 
 #### Decomposition
